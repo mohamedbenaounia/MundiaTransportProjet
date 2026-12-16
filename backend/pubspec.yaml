@@ -1,0 +1,22 @@
+name: mundiapolis_backend
+description: Dart backend REST & WebSocket API with Firebase Firestore integration for Mundiapolis Transport.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  crypto: ^3.0.6
+  http: ^1.2.2
+  mundiapolis_shared:
+    path: ../shared
+  shelf: ^1.4.2
+  shelf_cors_headers: ^0.1.5
+  shelf_router: ^1.1.4
+  shelf_web_socket: ^2.0.1
+  web_socket_channel: ^3.0.1
+
+dev_dependencies:
+  lints: ^5.0.0
+  test: ^1.25.8

@@ -1,0 +1,472 @@
+{
+  "users": [
+    {
+      "user": {
+        "id": "user_ilyas",
+        "name": "Ilyas Sekhsoukhi",
+        "email": "ilyas.sekhsoukhi@mundiapolis.ma",
+        "role": "student",
+        "studentNumber": "2024-0892",
+        "selectedZoneId": "zone_azhar",
+        "selectedStopId": "stop_tanwir",
+        "tripsCount": 24,
+        "notifyAt17": false
+      },
+      "passwordHash": "f7b89e2e420a993384d89cb760e2cc2de21714a58277eac0a55806c9cbca9da4"
+    },
+    {
+      "user": {
+        "id": "user_mohamed",
+        "name": "Mohamed Benaounia",
+        "email": "mohamed.benaounia@mundiapolis.ma",
+        "role": "student",
+        "studentNumber": "2024-0415",
+        "selectedZoneId": "zone_ainsbaa",
+        "selectedStopId": "stop_ainsbaa_gare",
+        "tripsCount": 18,
+        "notifyAt17": true
+      },
+      "passwordHash": "f7b89e2e420a993384d89cb760e2cc2de21714a58277eac0a55806c9cbca9da4"
+    },
+    {
+      "user": {
+        "id": "user_admin",
+        "name": "Administrateur",
+        "email": "admin@mundiapolis.ma",
+        "role": "admin",
+        "studentNumber": "ADM-001",
+        "selectedZoneId": "zone_azhar",
+        "selectedStopId": "stop_mundiapolis",
+        "tripsCount": 0,
+        "notifyAt17": false
+      },
+      "passwordHash": "b91df93232bd3c3c630e3ad80860e1ad319c5df17f7bf6aafddc1568e15c4473"
+    }
+  ],
+  "zones": [
+    {
+      "id": "zone_azhar",
+      "name": "Zone Azhar",
+      "colorHex": "#1E3A8A"
+    },
+    {
+      "id": "zone_ainsbaa",
+      "name": "Zone Ain sbaa",
+      "colorHex": "#0F766E"
+    },
+    {
+      "id": "zone_sidimoumen",
+      "name": "Zone Sidi moumen",
+      "colorHex": "#6D28D9"
+    }
+  ],
+  "lines": [
+    {
+      "id": "line_n01",
+      "number": "Transport N01",
+      "zoneId": "zone_azhar",
+      "zoneName": "Zone Azhar",
+      "departurePoint": "Bernoussi",
+      "destination": "Mundiapolis",
+      "departureTime": "07:40",
+      "returnDepartureTime": "17:15",
+      "status": "active"
+    },
+    {
+      "id": "line_n02",
+      "number": "Transport N02",
+      "zoneId": "zone_ainsbaa",
+      "zoneName": "Zone Ain sbaa",
+      "departurePoint": "Ain Sbaa Gare",
+      "destination": "Mundiapolis",
+      "departureTime": "07:35",
+      "returnDepartureTime": "17:30",
+      "status": "active"
+    },
+    {
+      "id": "line_n03",
+      "number": "Transport N03",
+      "zoneId": "zone_sidimoumen",
+      "zoneName": "Zone Sidi moumen",
+      "departurePoint": "Sidi Moumen",
+      "destination": "Mundiapolis",
+      "departureTime": "07:30",
+      "returnDepartureTime": "18:00",
+      "status": "active"
+    }
+  ],
+  "stops": [
+    {
+      "id": "stop_bernoussi",
+      "name": "Bernoussi",
+      "zoneId": "zone_azhar",
+      "latitude": 33.6112,
+      "longitude": -7.5015
+    },
+    {
+      "id": "stop_afriquia",
+      "name": "Station Afriquia",
+      "zoneId": "zone_azhar",
+      "latitude": 33.6034,
+      "longitude": -7.5102
+    },
+    {
+      "id": "stop_tanwir",
+      "name": "Tanwir",
+      "zoneId": "zone_azhar",
+      "latitude": 33.5951,
+      "longitude": -7.519
+    },
+    {
+      "id": "stop_anassi",
+      "name": "Anassi",
+      "zoneId": "zone_azhar",
+      "latitude": 33.5842,
+      "longitude": -7.5284
+    },
+    {
+      "id": "stop_ainsbaa_gare",
+      "name": "Ain Sbaa Gare",
+      "zoneId": "zone_ainsbaa",
+      "latitude": 33.607,
+      "longitude": -7.541
+    },
+    {
+      "id": "stop_roches_noires",
+      "name": "Roches Noires",
+      "zoneId": "zone_ainsbaa",
+      "latitude": 33.5965,
+      "longitude": -7.568
+    },
+    {
+      "id": "stop_hay_mohammadi",
+      "name": "Hay Mohammadi",
+      "zoneId": "zone_ainsbaa",
+      "latitude": 33.586,
+      "longitude": -7.552
+    },
+    {
+      "id": "stop_sidimoumen",
+      "name": "Sidi Moumen",
+      "zoneId": "zone_sidimoumen",
+      "latitude": 33.579,
+      "longitude": -7.511
+    },
+    {
+      "id": "stop_attacharouk",
+      "name": "Attacharouk",
+      "zoneId": "zone_sidimoumen",
+      "latitude": 33.5715,
+      "longitude": -7.523
+    },
+    {
+      "id": "stop_jawhara",
+      "name": "Jawhara",
+      "zoneId": "zone_sidimoumen",
+      "latitude": 33.564,
+      "longitude": -7.539
+    },
+    {
+      "id": "stop_sbata",
+      "name": "Sbata",
+      "zoneId": "zone_sidimoumen",
+      "latitude": 33.554,
+      "longitude": -7.562
+    },
+    {
+      "id": "stop_sidimaarouf",
+      "name": "Sidi Maarouf",
+      "zoneId": "zone_sidimoumen",
+      "latitude": 33.537,
+      "longitude": -7.624
+    },
+    {
+      "id": "stop_mundiapolis",
+      "name": "Mundiapolis",
+      "zoneId": "zone_azhar",
+      "latitude": 33.448,
+      "longitude": -7.531
+    }
+  ],
+  "passages": [
+    {
+      "id": "pas_n01_1",
+      "lineId": "line_n01",
+      "stopId": "stop_bernoussi",
+      "stopName": "Bernoussi",
+      "order": 1,
+      "time": "07:40",
+      "returnTime": "18:05",
+      "isShared": false
+    },
+    {
+      "id": "pas_n01_2",
+      "lineId": "line_n01",
+      "stopId": "stop_afriquia",
+      "stopName": "Station Afriquia",
+      "order": 2,
+      "time": "07:43",
+      "returnTime": "17:55",
+      "isShared": false
+    },
+    {
+      "id": "pas_n01_3",
+      "lineId": "line_n01",
+      "stopId": "stop_tanwir",
+      "stopName": "Tanwir",
+      "order": 3,
+      "time": "07:47",
+      "returnTime": "17:37",
+      "isShared": false
+    },
+    {
+      "id": "pas_n01_4",
+      "lineId": "line_n01",
+      "stopId": "stop_anassi",
+      "stopName": "Anassi",
+      "order": 4,
+      "time": "07:52",
+      "returnTime": "17:28",
+      "isShared": false
+    },
+    {
+      "id": "pas_n01_5",
+      "lineId": "line_n01",
+      "stopId": "stop_mundiapolis",
+      "stopName": "Mundiapolis",
+      "order": 5,
+      "time": "08:10",
+      "returnTime": "17:15",
+      "isShared": true
+    },
+    {
+      "id": "pas_n02_1",
+      "lineId": "line_n02",
+      "stopId": "stop_ainsbaa_gare",
+      "stopName": "Ain Sbaa Gare",
+      "order": 1,
+      "time": "07:35",
+      "returnTime": "18:00",
+      "isShared": false
+    },
+    {
+      "id": "pas_n02_2",
+      "lineId": "line_n02",
+      "stopId": "stop_roches_noires",
+      "stopName": "Roches Noires",
+      "order": 2,
+      "time": "07:42",
+      "returnTime": "17:50",
+      "isShared": false
+    },
+    {
+      "id": "pas_n02_3",
+      "lineId": "line_n02",
+      "stopId": "stop_hay_mohammadi",
+      "stopName": "Hay Mohammadi",
+      "order": 3,
+      "time": "07:50",
+      "returnTime": "17:42",
+      "isShared": false
+    },
+    {
+      "id": "pas_n02_4",
+      "lineId": "line_n02",
+      "stopId": "stop_mundiapolis",
+      "stopName": "Mundiapolis",
+      "order": 4,
+      "time": "08:10",
+      "returnTime": "17:30",
+      "isShared": true
+    },
+    {
+      "id": "pas_n03_1",
+      "lineId": "line_n03",
+      "stopId": "stop_sidimoumen",
+      "stopName": "Sidi Moumen",
+      "order": 1,
+      "time": "07:30",
+      "returnTime": "18:45",
+      "isShared": false
+    },
+    {
+      "id": "pas_n03_2",
+      "lineId": "line_n03",
+      "stopId": "stop_attacharouk",
+      "stopName": "Attacharouk",
+      "order": 2,
+      "time": "07:36",
+      "returnTime": "18:35",
+      "isShared": false
+    },
+    {
+      "id": "pas_n03_3",
+      "lineId": "line_n03",
+      "stopId": "stop_jawhara",
+      "stopName": "Jawhara",
+      "order": 3,
+      "time": "07:42",
+      "returnTime": "18:25",
+      "isShared": false
+    },
+    {
+      "id": "pas_n03_4",
+      "lineId": "line_n03",
+      "stopId": "stop_sbata",
+      "stopName": "Sbata",
+      "order": 4,
+      "time": "07:48",
+      "returnTime": "18:18",
+      "isShared": false
+    },
+    {
+      "id": "pas_n03_5",
+      "lineId": "line_n03",
+      "stopId": "stop_sidimaarouf",
+      "stopName": "Sidi Maarouf",
+      "order": 5,
+      "time": "07:56",
+      "returnTime": "18:10",
+      "isShared": false
+    },
+    {
+      "id": "pas_n03_6",
+      "lineId": "line_n03",
+      "stopId": "stop_mundiapolis",
+      "stopName": "Mundiapolis",
+      "order": 6,
+      "time": "08:10",
+      "returnTime": "18:00",
+      "isShared": true
+    }
+  ],
+  "buses": [
+    {
+      "id": "bus_n01",
+      "lineId": "line_n01",
+      "lineNumber": "Transport N01",
+      "latitude": 33.518824,
+      "longitude": -7.529648,
+      "nextStopId": "stop_mundiapolis",
+      "nextStopName": "Mundiapolis",
+      "nextStopTime": "08:10",
+      "remainingMinutes": 2,
+      "distanceKm": 0.6,
+      "trafficStatus": "Trafic fluide",
+      "isGpsActive": true,
+      "progressRatio": 0.8699999999999999,
+      "updatedAt": "2026-12-15T13:38:40.043959Z"
+    },
+    {
+      "id": "bus_n02",
+      "lineId": "line_n02",
+      "lineNumber": "Transport N02",
+      "latitude": 33.4687,
+      "longitude": -7.5341499999999995,
+      "nextStopId": "stop_mundiapolis",
+      "nextStopName": "Mundiapolis",
+      "nextStopTime": "08:10",
+      "remainingMinutes": 1,
+      "distanceKm": 0.3,
+      "trafficStatus": "Trafic modéré",
+      "isGpsActive": true,
+      "progressRatio": 0.9499999999999998,
+      "updatedAt": "2026-12-15T13:38:40.046007Z"
+    },
+    {
+      "id": "bus_n03",
+      "lineId": "line_n03",
+      "lineNumber": "Transport N03",
+      "latitude": 33.53785,
+      "longitude": -7.6209,
+      "nextStopId": "stop_sidimaarouf",
+      "nextStopName": "Sidi Maarouf",
+      "nextStopTime": "07:56",
+      "remainingMinutes": 2,
+      "distanceKm": 0.9,
+      "trafficStatus": "Trafic fluide",
+      "isGpsActive": true,
+      "progressRatio": 0.7899999999999999,
+      "updatedAt": "2026-12-15T13:38:40.065316Z"
+    }
+  ],
+  "complaints": [
+    {
+      "id": "comp_1",
+      "trackingCode": "REC-2026-001",
+      "authorId": "user_ilyas",
+      "authorName": "Ilyas Sekhsoukhi",
+      "authorEmail": "ilyas.sekhsoukhi@mundiapolis.ma",
+      "lineId": "line_n01",
+      "lineNumber": "Transport N01",
+      "type": "Retard de transport",
+      "description": "Le bus est arrivé avec 12 minutes de retard à l'arrêt Tanwir ce matin.",
+      "status": "a_traiter",
+      "createdAt": "2026-12-15T08:11:16.076768Z",
+      "photoName": null,
+      "adminResponse": "",
+      "updatedAt": null
+    },
+    {
+      "id": "comp_2",
+      "trackingCode": "REC-2026-002",
+      "authorId": "user_mohamed",
+      "authorName": "Mohamed Benaounia",
+      "authorEmail": "mohamed.benaounia@mundiapolis.ma",
+      "lineId": "line_n03",
+      "lineNumber": "Transport N03",
+      "type": "Changement de trajet",
+      "description": "Déviation temporaire constatée près de Jawhara sans notification préalable.",
+      "status": "a_traiter",
+      "createdAt": "2026-12-15T05:11:16.076768Z",
+      "photoName": null,
+      "adminResponse": "",
+      "updatedAt": null
+    },
+    {
+      "id": "comp_3",
+      "trackingCode": "REC-2026-003",
+      "authorId": "user_ilyas",
+      "authorName": "Ilyas Sekhsoukhi",
+      "authorEmail": "ilyas.sekhsoukhi@mundiapolis.ma",
+      "lineId": "line_n01",
+      "lineNumber": "Transport N01",
+      "type": "Objet oublié",
+      "description": "J'ai oublié un cahier bleu à l'arrière du bus Transport N01.",
+      "status": "en_cours",
+      "createdAt": "2026-12-14T10:11:16.076768Z",
+      "photoName": null,
+      "adminResponse": "Le chauffeur a été contacté pour vérifier les objets trouvés.",
+      "updatedAt": "2026-12-15T00:11:16.076768Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif_1",
+      "userId": "all",
+      "title": "Transport N01 en approche",
+      "body": "Le bus N01 arrivera à Tanwir à 07:47.",
+      "type": "bus",
+      "isRead": true,
+      "createdAt": "2026-12-15T09:56:16.076768Z"
+    },
+    {
+      "id": "notif_2",
+      "userId": "user_ilyas",
+      "title": "Réclamation REC-2026-003 en cours",
+      "body": "L'administration vérifie votre signalement concernant l'objet oublié.",
+      "type": "complaint",
+      "isRead": false,
+      "createdAt": "2026-12-15T07:11:16.076768Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "audit_1",
+      "actorEmail": "admin@mundiapolis.ma",
+      "action": "Initialisation du réseau",
+      "target": "3 lignes · 13 arrêts configurés",
+      "timestamp": "2026-12-14T10:11:16.092541Z"
+    }
+  ]
+}

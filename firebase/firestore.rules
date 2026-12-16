@@ -1,0 +1,71 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function hasMundiapolisEmail() {
+      return isSignedIn()
+        && request.auth.token.email != null
+        && request.auth.token.email.matches('.*@mundiapolis\\.ma$');
+    }
+
+    function isAdmin() {
+      return hasMundiapolisEmail() && (
+        request.auth.token.email == 'admin@mundiapolis.ma' ||
+        get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin'
+      );
+    }
+
+    match /users/{userId} {
+      allow read: if hasMundiapolisEmail() && (request.auth.uid == userId || isAdmin());
+      allow create, update: if hasMundiapolisEmail() && (request.auth.uid == userId || isAdmin());
+      allow delete: if isAdmin();
+    }
+
+    match /zones/{zoneId} {
+      allow read: if hasMundiapolisEmail();
+      allow write: if isAdmin();
+    }
+
+    match /lines/{lineId} {
+      allow read: if hasMundiapolisEmail();
+      allow write: if isAdmin();
+    }
+
+    match /stops/{stopId} {
+      allow read: if hasMundiapolisEmail();
+      allow write: if isAdmin();
+    }
+
+    match /passages/{passageId} {
+      allow read: if hasMundiapolisEmail();
+      allow write: if isAdmin();
+    }
+
+    match /buses/{busId} {
+      allow read: if hasMundiapolisEmail();
+      allow write: if isAdmin();
+    }
+
+    match /complaints/{complaintId} {
+      allow read: if hasMundiapolisEmail() &&
+        (resource.data.authorId == request.auth.uid || isAdmin());
+      allow create: if hasMundiapolisEmail() &&
+        request.resource.data.authorId == request.auth.uid;
+      allow update: if isAdmin();
+      allow delete: if isAdmin();
+    }
+
+    match /notifications/{notifId} {
+      allow read: if hasMundiapolisEmail() &&
+        (resource.data.userId == 'all' || resource.data.userId == request.auth.uid || isAdmin());
+      allow write: if hasMundiapolisEmail();
+    }
+
+    match /auditLogs/{logId} {
+      allow read, write: if isAdmin();
+    }
+  }
+}
