@@ -1,4 +1,4 @@
-# 🚌 Mundiapolis Transport (`MundiaCarProjet`)
+# 🚌 Mundiapolis Transport (`MundiaTransportProjet`)
 
 > Application mobile et web (Flutter Material 3 + Backend Dart + Firebase) dédiée à la gestion, au suivi en temps réel et à l'optimisation du transport universitaire pour **l'Université Mundiapolis — Casablanca**.
 
